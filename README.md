@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎯 Donation Goal Widget
 
-## Getting Started
+A **fully customizable**, **Vercel-deployable** donation goal widget for streamers, creators, and communities.
 
-First, run the development server:
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/donation-goal)
+
+## ✨ Features
+
+- 🎨 **5 Premium Themes** — Clean, Neon, Gradient, Minimal, Cyberpunk
+- 💰 **15+ Currencies** — USD, EUR, GBP, INR, JPY, and more
+- 🔗 **Embeddable** — iframe, OBS Browser Source, any web page
+- ⚙️ **Fully Customizable** — Colors, fonts, sizes, animations, messages
+- 🚀 **Zero Backend** — All config in URL params, no database needed
+- 📱 **Responsive** — Works on any screen size
+- 🆓 **Free & Open Source** — No account required
+
+## 🚀 Quick Deploy
+
+### Deploy to Vercel (Recommended)
+
+1. Click the **Deploy with Vercel** button above
+2. Connect your GitHub account
+3. Vercel auto-detects Next.js and deploys
+4. Visit your deployment URL to configure your widget
+
+### Run Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📖 Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Configure** — Adjust all settings on the dashboard (goal amount, colors, theme, etc.)
+2. **Copy URL** — Copy the generated Widget URL
+3. **Embed** — Paste into OBS Browser Source, iframe, or any web page
 
-## Learn More
+### OBS Setup
 
-To learn more about Next.js, take a look at the following resources:
+1. In OBS, click **+** under Sources → **Browser**
+2. Name it "Donation Goal"
+3. Paste the Widget URL
+4. Set Width: **600**, Height: **80**
+5. Check **"Shutdown source when not visible"**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### iframe Embed
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```html
+<iframe
+  src="YOUR_WIDGET_URL"
+  width="600"
+  height="80"
+  frameborder="0"
+  style="border:none;background:transparent;"
+  allowtransparency="true"
+></iframe>
+```
 
-## Deploy on Vercel
+## 🎨 Themes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| Theme | Description |
+|-------|-------------|
+| Clean | Classic green gradient with subtle glow |
+| Neon | Vibrant pink-purple with pulsing neon effect |
+| Gradient | Rainbow gradient with shifting hue animation |
+| Minimal | Muted indigo with clean, flat design |
+| Cyberpunk | Matrix-green with glitch animation |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠️ Tech Stack
+
+- **Next.js 14** (App Router)
+- **Vanilla CSS** (no dependencies)
+- **Vercel** (deployment)
+
+## 📄 License
+
+MIT — Free to use, modify, and distribute.
